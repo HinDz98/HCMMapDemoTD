@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Bản đồ Tương tác TP HCM</title>
+    <!-- Tải Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+        crossorigin=""/>
+    <!-- Tải Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20n6sB9sV56M/aE7P1R34wFv6sM9f8C1F4lG+0t1B6M="
+        crossorigin=""></script>
+    
+    <!-- Liên kết đến CSS và JS Tùy chỉnh của bạn -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="text-center">Bản Đồ Mô Phỏng Phường/Xã TP HCM</h1>
+        
+        <!-- Khu vực hiển thị Bản đồ Leaflet -->
+        <div id="map-hcm"></div>
+        
+        <!-- Bảng điều khiển (Mô phỏng các nút Dân số, Diện tích...) -->
+        <div class="control-panel">
+            <button id="btn_dientich" class="active">Diện tích</button>
+            <button id="btn_danso">Dân số</button>
+            <button id="btn_matdo">Mật độ</button>
+        </div>
+
+        <!-- Thang màu chú giải -->
+        <div id="legend" class="legend-panel">
+            <h4>Chú giải</h4>
+            <p>Giá trị từ Thấp (Trắng) đến Cao (Đỏ)</p>
+        </div>
+    </div>
+
+    <!-- Liên kết đến logic JavaScript tùy chỉnh -->
+    <script src="script.js"></script>
+</body>
+</html>
